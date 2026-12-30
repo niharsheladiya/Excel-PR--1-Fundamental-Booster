@@ -80,13 +80,7 @@ The workbook contains **three real-looking datasets**, each with 20 records, and
 
 [![▶️ Watch Video Demo](https://drive.google.com/file/d/1UlRnsqCs283dVMdmklxoZNSWiFAhYNC2/view?usp=sharing)
 
-### 🔗 Video Demo Link:
 
-**`👉 PASTE_YOUR_VIDEO_LINK_HERE 👈`**
-
-<sub>✏️ *Replace `PASTE_YOUR_VIDEO_LINK_HERE` (in both places above) with your YouTube / Google Drive / Loom link.*</sub>
-
-</div>
 
 <!--
 📸 OPTIONAL: Add screenshots of your sheets here, for example:
