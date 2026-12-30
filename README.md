@@ -78,7 +78,7 @@ The workbook contains **three real-looking datasets**, each with 20 records, and
 
 ### 📺 Watch the Full Project Walk-through
 
-[![▶️ Watch Video Demo](https://drive.google.com/file/d/1UlRnsqCs283dVMdmklxoZNSWiFAhYNC2/view?usp=sharing)
+[▶️ Watch Video Demo](https://drive.google.com/file/d/1UlRnsqCs283dVMdmklxoZNSWiFAhYNC2/view?usp=sharing)
 
 
 
