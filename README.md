@@ -78,7 +78,7 @@ The workbook contains **three real-looking datasets**, each with 20 records, and
 
 ### 📺 Watch the Full Project Walk-through
 
-[![▶️ Watch Video Demo](https://img.shields.io/badge/▶️_WATCH_VIDEO_DEMO-CLICK_HERE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](PASTE_YOUR_VIDEO_LINK_HERE)
+[![▶️ Watch Video Demo](https://drive.google.com/file/d/1UlRnsqCs283dVMdmklxoZNSWiFAhYNC2/view?usp=sharing)
 
 ### 🔗 Video Demo Link:
 
